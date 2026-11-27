@@ -1,33 +1,75 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Midnight Ledger — 74 Real Black Friday Deals, Each Boxed, Priced and Verdicted</title>
-<meta name="description" content="74 real Black Friday deals checked tonight, 28 Nov 2026, each in its own dark box with the full price, the saving and a verdict. $14,381.07 of total savings across 10 stores.">
+<title>The Midnight Ledger — 74 Real Black Friday Deals, Checked Tonight</title>
 <link rel="stylesheet" href="style.css">
-<script type="module" src="main.js"></script>
 </head>
 <body>
-<header class="hero">
-  <p class="kicker">Black Friday &middot; Night of 27&ndash;28 Nov 2026 &middot; Checked tonight, 28 Nov 2026</p>
-  <h1>The Midnight Ledger</h1>
-  <p class="subtitle">74 real Black Friday deals, each boxed, priced and verdicted before the clock strikes twelve &mdash; the deepest cuts from ten stores, with the saving spelled out on every single box.</p>
-  <dl class="stats" id="stats"></dl>
-  <p class="checked-line">Every price was checked tonight, 28 Nov 2026, against the retailer&rsquo;s own page or a roundup naming the retailer. Sale price vs the retailer&rsquo;s own usual price. Nothing invented.</p>
-</header>
-<main id="app"></main>
-<footer>
-  <section class="trust" aria-label="Why trust this ledger">
-    <h2>Why trust this ledger</h2>
-    <ul>
-      <li>Every price was checked on the night of 27&ndash;28 Nov 2026 against the retailer&rsquo;s own page or a roundup naming the retailer.</li>
-      <li>The sale price is always shown next to the retailer&rsquo;s own usual price for the same item &mdash; so the saving is arithmetic, not a headline.</li>
-      <li>Every deal carries a verdict: GENUINE, SOLID or WEAK, worked out from the discount depth and the dollars saved.</li>
-      <li>Nothing here is invented. If a price could not be checked, it is not on the board.</li>
-    </ul>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="kicker">Black Friday &middot; 28 Nov 2026 &middot; Midnight Edition</p>
+    <h1>The Midnight Ledger &mdash; <span class="gold">74 real Black Friday deals</span>, every price checked tonight, every saving in its own gold-lit box</h1>
+    <p class="lede">One dark book of the night&rsquo;s best prices: <strong>74 deals across 10 stores</strong>, each with its sale price, its usual price, its discount, and an honest verdict on whether the cut is real. No guesswork, no inflated &ldquo;was&rdquo; prices &mdash; just the ledger.</p>
+    <div class="stats" id="stats">
+      <div class="stat"><span class="num">74</span><span class="lbl">deals checked</span></div>
+      <div class="stat"><span class="num">$14,381.07</span><span class="lbl">total savings</span></div>
+      <div class="stat"><span class="num">70%</span><span class="lbl">deepest discount</span></div>
+      <div class="stat"><span class="num">10</span><span class="lbl">stores covered</span></div>
+    </div>
+  </header>
+
+  <main id="browse">
+    <h2 class="rail-title">Top 5 biggest savings <span>&mdash; the gold rail</span></h2>
+    <p class="rail-sub">The five deals that save the most dollars tonight. Tap one to open its full page.</p>
+    <div class="rail" id="rail"></div>
+
+    <section class="filters" aria-label="Find a deal">
+      <div class="filters-row">
+        <input class="search" id="search" type="search" placeholder="Search deals &mdash; try &ldquo;MacBook&rdquo;, &ldquo;Dyson&rdquo;, &ldquo;LEGO&rdquo;&hellip;" aria-label="Search deals">
+        <select class="select" id="storeFilter" aria-label="Filter by store">
+          <option value="">All stores</option>
+        </select>
+        <select class="select" id="minDiscount" aria-label="Minimum discount">
+          <option value="0">Any discount</option>
+          <option value="15">15% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+          <option value="70">70% off</option>
+        </select>
+        <select class="select" id="sortBy" aria-label="Sort deals">
+          <option value="savings">Biggest dollar saving</option>
+          <option value="percent">Biggest discount %</option>
+          <option value="newest">Newest first</option>
+          <option value="price">Lowest sale price</option>
+        </select>
+      </div>
+      <div class="chips" id="chips"></div>
+      <p class="count-line" id="countLine"></p>
+    </section>
+
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <section id="detailWrap" hidden>
+    <a class="back-link" href="#/">&larr; Back to all 74 deals</a>
+    <div class="detail" id="detail"></div>
   </section>
-  <p class="foot-note">The Midnight Ledger &middot; 74 deals &middot; 10 stores &middot; Checked tonight, 28 Nov 2026</p>
-</footer>
+
+  <section class="trust">
+    <h2>Why trust this ledger</h2>
+    <p>Every price in this ledger was checked on the night of 27&ndash;28 Nov 2026 against the retailer&rsquo;s own page or a roundup naming the retailer. The sale price sits next to the retailer&rsquo;s own usual price for the same item, so the discount and the dollars saved are simple subtraction &mdash; nothing invented, nothing estimated.</p>
+    <p>Each deal carries a verdict: GENUINE means a real drop, well below its usual price; SOLID means a fair cut; WEAK means a small cut worth a second look before you buy.</p>
+  </section>
+
+  <footer>
+    <p>Checked tonight, 28 Nov 2026 &middot; Sale prices are the retailers&rsquo; Black Friday prices; &ldquo;was&rdquo; prices are each retailer&rsquo;s own usual price for the same item. Store links open the retailer&rsquo;s site. The Midnight Ledger is an independent deal finder, not affiliated with any store named here.</p>
+  </footer>
+
+</div>
+<script src="data.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
