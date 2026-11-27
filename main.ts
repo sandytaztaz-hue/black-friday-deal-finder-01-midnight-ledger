@@ -25,7 +25,7 @@ function main(): void {
   const indexHtml = join(appDir, "index.html");
 
   if (!existsSync(indexHtml) || !statSync(indexHtml).isFile()) {
-    fail("app/index.html is missing");
+    fail("app/index.html is missing (looked for " + indexHtml + ")");
   }
   if (!existsSync(shotsDir) || !statSync(shotsDir).isDirectory()) {
     fail("screenshots/ is missing");
